@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qassem-kubernetes-platformops"
+version = "0.1.0"
+description = "Enterprise Kubernetes PlatformOps project by Qassem."
+requires-python = ">=3.10"
+authors = [
+    { name = "Kasem Adra" }
+]
+license = { text = "MIT" }
+
+[project.scripts]
+qplatform = "platformops.cli.main:main"
+
+[tool.setuptools]
+packages = ["platformops"]

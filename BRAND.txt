@@ -1,0 +1,4 @@
+Qassem Kubernetes PlatformOps
+Owner: Kasem Adra
+Brand: Qassem
+Focus: Kubernetes • PlatformOps • DevSecOps • GitOps

@@ -1,0 +1,13 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: qassem-platform
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/Kasem-Adra/Qassem-Kubernetes-PlatformOps
+    targetRevision: HEAD
+    path: platformops/kubernetes
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: qassem-platform
