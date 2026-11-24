@@ -67,3 +67,16 @@ qplatform --help
 ## License
 
 MIT License.
+
+
+## Reproduce the checks
+
+Use Python 3.10 or later. From this directory:
+
+```sh
+python -m pip install -e . pytest
+python -m pytest -q
+qplatform --help
+```
+
+The test covers CLI argument parsing. Kubernetes, Argo CD, Terraform, Prometheus and Grafana files are lab examples. Review and validate them in an isolated cluster before adapting them to a real environment. The repository does not provide cluster integration test results. See the checked-in [license notice](LICENSE).
